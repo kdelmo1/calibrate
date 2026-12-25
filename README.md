@@ -50,7 +50,7 @@ Chrome extension (MV3)                                Google Cloud
 ```
 
 - The **Gemini API key never ships in the extension.** It lives in Secret Manager and is used only
-  by our Cloud Run server, which accepts requests from our extension only (CORS allow-list).
+  by our Cloud Run server, which uses a CORS allow-list to block requests from other websites.
 - Calendar access uses Chrome's built-in Google sign-in (`chrome.identity`).
 - Events go into their own calendar, so nothing touches your existing events, and Undo deletes it.
 - The 3 demo inputs have saved results built in, so the demo still works offline.
